@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Flor Backend",
+			"type": "shell",
+			"command": ".venv/Scripts/python.exe",
+			"args": [
+				"-m",
+				"uvicorn",
+				"backend.app.main:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8000",
+				"--reload"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
